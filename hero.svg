@@ -1,0 +1,73 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 420" width="1200" height="420" role="img" aria-label="Mirza Fahad - Software Engineer, Flutter Developer. 3+ years, 1,000+ users, 500+ vehicles, 18,000+ assets">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#05060f"/>
+      <stop offset="1" stop-color="#0d1330"/>
+    </linearGradient>
+    <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#7c7cff"/>
+      <stop offset="1" stop-color="#00d9ff"/>
+    </linearGradient>
+    <radialGradient id="glow">
+      <stop offset="0" stop-color="#7c7cff" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#7c7cff" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M40 0H0V40" fill="none" stroke="#7c7cff" stroke-opacity="0.09"/>
+    </pattern>
+    <clipPath id="frame"><rect width="1200" height="420" rx="20"/></clipPath>
+  </defs>
+  <style>
+    .sans { font-family: 'Segoe UI', Helvetica, Arial, sans-serif; }
+    .mono { font-family: Consolas, 'SFMono-Regular', Menlo, monospace; }
+    .spin { transform-origin: 990px 145px; animation: spin 18s linear infinite; }
+    .rev  { transform-origin: 990px 145px; animation: spin 12s linear infinite reverse; }
+    .blink { animation: blink 1.6s ease-in-out infinite; }
+    .scan { animation: scan 6s linear infinite; }
+    @keyframes spin { to { transform: rotate(360deg); } }
+    @keyframes blink { 50% { opacity: 0.25; } }
+    @keyframes scan { from { transform: translateX(-300px); } to { transform: translateX(1300px); } }
+    @media (prefers-reduced-motion: reduce) { .spin, .rev, .blink, .scan { animation: none; } }
+  </style>
+  <g clip-path="url(#frame)">
+    <rect width="1200" height="420" fill="url(#bg)"/>
+    <rect width="1200" height="420" fill="url(#grid)"/>
+    <circle cx="990" cy="145" r="210" fill="url(#glow)"/>
+
+    <circle class="blink" cx="66" cy="54" r="6" fill="#8bffb0"/>
+    <text class="mono" x="84" y="60" font-size="17" fill="#8bffb0" letter-spacing="3">SYSTEM ONLINE // LAHORE, PK</text>
+
+    <text class="sans" x="60" y="152" font-size="76" font-weight="800" fill="#f2f4ff" letter-spacing="4">MIRZA FAHAD</text>
+    <rect x="62" y="172" width="420" height="4" rx="2" fill="url(#neon)"/>
+    <text class="sans" x="60" y="218" font-size="28" fill="#c6ccf5">Software Engineer  •  Flutter Developer</text>
+    <text class="mono" x="60" y="254" font-size="18" fill="#00d9ff">Flutter · Java Spring Boot · Laravel · Scrum Delivery</text>
+
+    <g fill="none" stroke="url(#neon)">
+      <circle class="spin" cx="990" cy="145" r="96" stroke-width="2" stroke-dasharray="120 40 20 40"/>
+      <circle class="rev" cx="990" cy="145" r="72" stroke-width="6" stroke-dasharray="60 30" stroke-opacity="0.6"/>
+      <circle cx="990" cy="145" r="48" stroke-width="1"/>
+    </g>
+    <text class="mono" x="990" y="157" font-size="34" font-weight="700" fill="#f2f4ff" text-anchor="middle">&lt;/&gt;</text>
+
+    <g fill="#0b1024" stroke="#7c7cff" stroke-opacity="0.45">
+      <rect x="60" y="300" width="255" height="88" rx="12"/>
+      <rect x="335" y="300" width="255" height="88" rx="12"/>
+      <rect x="610" y="300" width="255" height="88" rx="12"/>
+      <rect x="885" y="300" width="255" height="88" rx="12"/>
+    </g>
+    <g class="sans" font-size="34" font-weight="800" fill="#ffffff" text-anchor="middle">
+      <text x="187" y="342">3+</text>
+      <text x="462" y="342">1,000+</text>
+      <text x="737" y="342">500+</text>
+      <text x="1012" y="342">18,000+</text>
+    </g>
+    <g class="mono" font-size="14" fill="#9aa3d6" text-anchor="middle" letter-spacing="1">
+      <text x="187" y="370">YEARS EXPERIENCE</text>
+      <text x="462" y="370">APP USERS</text>
+      <text x="737" y="370">FLEET VEHICLES</text>
+      <text x="1012" y="370">ASSETS TRACKED</text>
+    </g>
+
+    <rect class="scan" x="0" y="0" width="220" height="3" fill="url(#neon)"/>
+  </g>
+</svg>
