@@ -1,3 +1,4 @@
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:050510,35:0B1020,65:131A33,100:050510&height=14&section=header"/>
 </p>
@@ -6,25 +7,25 @@
 
 # MIRZA FAHAD
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3200&pause=1200&color=7C7CFF&center=true&vCenter=true&width=900&lines=Technical+Project+Manager+%E2%80%A2+Enterprise+Systems+Architect;Building+Scalable+ERP+Platforms+%26+Mobile+Products;AI+Automation+%E2%80%A2+Product+Strategy+%E2%80%A2+Engineering+Leadership;Designing+Systems+That+Scale+Beyond+Teams" />
-
-<br/>
-<br/>
-
-<p align="center">
-  <img src="https://img.shields.io/badge/Technical_Project_Manager-0B1020?style=for-the-badge&logo=vercel&logoColor=white&labelColor=050510&color=7C7CFF"/>
-  <img src="https://img.shields.io/badge/Flutter_Engineer-0B1020?style=for-the-badge&logo=flutter&logoColor=white&labelColor=050510&color=00D9FF"/>
-  <img src="https://img.shields.io/badge/ERP_Architect-0B1020?style=for-the-badge&logo=sap&logoColor=white&labelColor=050510&color=6C63FF"/>
-  <img src="https://img.shields.io/badge/AI_&_Automation-0B1020?style=for-the-badge&logo=openai&logoColor=white&labelColor=050510&color=8BFFB0"/>
-</p>
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=3200&pause=1200&color=7C7CFF&center=true&vCenter=true&width=900&lines=Software+Engineer+%E2%80%A2+Flutter+Developer;Building+Production-Ready+Mobile+Applications;Java+Spring+Boot+%E2%80%A2+Backend+Development;Turning+Business+Problems+Into+Software;Independent+Product+Builder+%E2%80%A2+Tech+Enthusiast"/>
 
 <br/>
 
-<p align="center">
-  <img src="https://komarev.com/ghpvc/?username=fahadmirfa&style=for-the-badge&color=7C7CFF&label=PROFILE+VIEWS"/>
-  <img src="https://img.shields.io/github/followers/fahadmirfa?style=for-the-badge&logo=github&color=00D9FF&labelColor=050510"/>
-  <img src="https://img.shields.io/badge/Open_To-Leadership_Roles-8BFFB0?style=for-the-badge&labelColor=050510"/>
-</p>
+<img src="https://img.shields.io/badge/Software_Engineer-0B1020?style=for-the-badge&logo=code&logoColor=white&labelColor=050510&color=7C7CFF"/>
+<img src="https://img.shields.io/badge/Flutter_Developer-0B1020?style=for-the-badge&logo=flutter&logoColor=white&labelColor=050510&color=00D9FF"/>
+<img src="https://img.shields.io/badge/Java_Spring_Boot-0B1020?style=for-the-badge&logo=springboot&logoColor=white&labelColor=050510&color=6C63FF"/>
+<img src="https://img.shields.io/badge/Project_Management-0B1020?style=for-the-badge&logo=jira&logoColor=white&labelColor=050510&color=8BFFB0"/>
+
+<br/><br/>
+
+<img src="https://komarev.com/ghpvc/?username=fahadmirfa&style=for-the-badge&color=7C7CFF&label=PROFILE+VIEWS"/>
+<img src="https://img.shields.io/github/followers/fahadmirfa?style=for-the-badge&logo=github&color=00D9FF&labelColor=050510"/>
+
+<br/><br/>
+
+**Software Engineer | Flutter Developer | Java Spring Boot Developer**
+
+Lahore, Pakistan
 
 </div>
 
@@ -32,88 +33,138 @@
 
 # <img width="28" src="https://img.icons8.com/fluency/48/console.png"/> WHOAMI
 
-<div align="center">
-
 <table>
 <tr>
-<td width="55%" valign="top">
+<td width="58%" valign="top">
 
 ```bash
 > initializing developer profile...
 
 Name        :: Mirza Fahad
-Role        :: Technical Project Manager
-Focus       :: Enterprise ERP + Mobile Systems
+Role        :: Software Engineer
+Speciality  :: Flutter & Mobile Development
+Backend     :: Java • Spring Boot • Laravel
+Frontend    :: Flutter • React • Tailwind
+Database    :: PostgreSQL • Firebase • MySQL
+Experience  :: 2+ Years
 Location    :: Lahore, Pakistan
-Stack       :: Flutter • Kotlin • Python • Firebase
-Leadership  :: Agile Delivery • Product Strategy
-Mission     :: Build systems that scale elegantly
 
-status: available_for_high_impact_projects = true
+Focus       :: Production Applications
+Interests   :: AI • Automation • SaaS
+Approach    :: Build. Improve. Scale.
+
+status: building_the_future = true
 ```
 
-<br/>
+### About Me
 
-```typescript
-const fahad = {
-  architecture: [
-    "Enterprise ERP Systems",
-    "Workflow Automation",
-    "AI-driven Operational Tools",
-    "Mobile Product Ecosystems"
-  ],
+I'm a Software Engineer with 2+ years of professional experience building production-ready mobile applications for enterprise operations and international clients.
 
-  currentlyBuilding: {
-    systems: "Enterprise-grade operational platforms",
-    learning: "Advanced AI tooling & automation pipelines",
-    direction: "Technical leadership + scalable products"
-  },
+My primary expertise is Flutter development, with hands-on experience in Java Spring Boot backend development, REST API integration, database management and full-stack product development.
 
-  strengths: [
-    "Cross-functional execution",
-    "Product-focused engineering",
-    "Technical project leadership",
-    "Delivery optimization"
-  ],
+I've independently developed mobile applications supporting enterprise operations involving:
 
-  philosophy:
-    "Great systems are invisible, scalable, and reliable."
-};
-```
+- 1,000+ employees
+- 500+ vehicles across 70 regions
+- 18,000+ enterprise assets
+
+Beyond professional work, I independently build software products and SaaS solutions, combining engineering, product thinking and business workflows.
 
 </td>
 
-<td width="45%" valign="top">
+<td width="42%" valign="top" align="center">
 
-<div align="center">
+<img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="100%"/>
 
-<img src="https://media.giphy.com/media/L1R1tvI9svkIWwpVYr/giphy.gif" width="100%" />
-
-<br/>
-
-<img src="https://img.shields.io/badge/ENTERPRISE_SYSTEMS-7C7CFF?style=for-the-badge&labelColor=050510"/>
 <br/><br/>
-<img src="https://img.shields.io/badge/MOBILE_ARCHITECTURE-00D9FF?style=for-the-badge&labelColor=050510"/>
+
+<img src="https://img.shields.io/badge/FLUTTER_DEVELOPMENT-7C7CFF?style=for-the-badge&labelColor=050510"/>
+
 <br/><br/>
-<img src="https://img.shields.io/badge/AI_AUTOMATION-8BFFB0?style=for-the-badge&labelColor=050510"/>
+
+<img src="https://img.shields.io/badge/BACKEND_ENGINEERING-00D9FF?style=for-the-badge&labelColor=050510"/>
+
 <br/><br/>
-<img src="https://img.shields.io/badge/PRODUCT_STRATEGY-6C63FF?style=for-the-badge&labelColor=050510"/>
 
-</div>
+<img src="https://img.shields.io/badge/PRODUCT_BUILDING-8BFFB0?style=for-the-badge&labelColor=050510"/>
+
+<br/><br/>
+
+<img src="https://img.shields.io/badge/AGILE_DELIVERY-6C63FF?style=for-the-badge&labelColor=050510"/>
 
 </td>
 </tr>
 </table>
 
-</div>
+---
+
+# <img width="28" src="https://img.icons8.com/fluency/48/workstation.png"/> PROFESSIONAL EXPERIENCE
+
+### SOS Pakistan
+
+**Flutter Developer & Software Project Manager**
+
+<text>December 2024 – Present | Lahore, Pakistan</text>
+
+Working on enterprise mobile applications and internal management systems, independently owning mobile implementation and API integration while coordinating cross-functional development activities.
+
+**Key Contributions**
+
+- Independently designed, developed and maintained production Flutter applications.
+- Delivered work across 5 Flutter applications and 3 internal management dashboards.
+- Coordinated a 14–15-member development team.
+- Managed sprint planning, task tracking, code reviews and issue resolution.
+- Integrated Laravel APIs for HR and asset management platforms.
+- Integrated MERN APIs for enterprise fleet operations.
+- Supported production troubleshooting, testing and application releases.
+
+**Enterprise Applications**
+
+| Platform | Business Impact |
+|---|---|
+| SOS Konnect | Employee self-service for 1,000+ users |
+| Fleet Management | Operations across 70 regions and 500+ vehicles |
+| Asset Management | Tracking 18,000+ enterprise assets |
+
+<br/>
+
+### JEUX Developers
+
+**Flutter Developer & Junior Project Manager**
+
+November 2023 – November 2024
+
+Worked on mobile-first products for local and international clients across multiple business domains.
+
+**Key Contributions**
+
+- Developed Flutter applications for event management, automotive services, fitness and multi-vendor e-commerce.
+- Implemented responsive mobile interfaces and REST API integrations.
+- Collaborated with UI/UX and backend development teams.
+- Supported QA, debugging and application publishing.
+- Participated in requirement discussions, milestone tracking and client coordination.
 
 ---
 
-# <img width="28" src="https://img.icons8.com/fluency/48/source-code.png"/> EXPERIENCE
+# <img width="28" src="https://img.icons8.com/fluency/48/source-code.png"/> TECHNICAL SKILLS
 
 <div align="center">
 
-### PROFESSIONAL TIMELINE
+### MOBILE DEVELOPMENT
+
+<img src="https://skillicons.dev/icons?i=flutter,dart,android,apple"/>
+
+### BACKEND DEVELOPMENT
+
+<img src="https://skillicons.dev/icons?i=java,spring,laravel,nodejs,express"/>
+
+### FRONTEND & DATABASES
+
+<img src="https://skillicons.dev/icons?i=react,js,ts,tailwind,postgres,firebase,mysql"/>
+
+### DEVELOPMENT TOOLS
+
+<img src="https://skillicons.dev/icons?i=git,github,vscode,androidstudio,figma,postman"/>
 
 </div>
 
@@ -121,138 +172,44 @@ const fahad = {
 
 <table>
 <tr>
-<td width="15%" align="center">
+<td width="33%" valign="top">
 
-```txt
-2024
-→
-PRESENT
-```
+**Mobile Engineering**
 
-</td>
-
-<td width="85%" valign="top">
-
-## SOS Pakistan
-
-### Technical Project Manager • Associate Software Engineer
-
-```yaml
-Location: Lahore, Pakistan
-Type: Full-time
-Domain: Enterprise Operations Infrastructure
-```
-
-Leading enterprise-grade digital transformation initiatives across operational, logistics, financial, and organizational ecosystems.
-
-### Core Impact
-
-- Architected and managed mission-critical ERP modules
-- Bridged engineering, leadership, and operational teams
-- Directed agile delivery cycles across multiple products
-- Improved workflow automation and reporting visibility
-- Coordinated scalable enterprise mobile systems
-
-<br/>
-
-### Systems Delivered
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-#### FMS
-Fleet Management System
-
-- Real-time fleet intelligence
-- Predictive maintenance workflows
-- Utilization analytics
-- Operational visibility dashboards
-
-<br/>
-
-#### AMS
-Asset Management System
-
-- Enterprise asset lifecycle tracking
-- Monitoring & registration pipelines
-- Centralized operational management
+- Flutter & Dart
+- Android & iOS
+- Responsive UI
+- State Management
+- REST API Integration
+- Firebase
+- App Store Releases
 
 </td>
+<td width="33%" valign="top">
 
-<td width="50%" valign="top">
+**Backend Engineering**
 
-#### IMS
-Invoice Management System
-
-- Automated billing workflows
-- Audit-ready reporting systems
-- Financial lifecycle orchestration
-
-<br/>
-
-#### CDTS
-Cash Disbursement System
-
-- Secure transaction architecture
-- Compliance-ready audit trails
-- Financial traceability pipelines
+- Java
+- Spring Boot
+- RESTful APIs
+- JWT Authentication
+- Role-Based Authorization
+- Laravel API Integration
+- MERN API Integration
 
 </td>
-</tr>
-</table>
+<td width="33%" valign="top">
 
-<br/>
+**Development Practices**
 
-<p align="left">
-  <img src="https://img.shields.io/badge/Agile_Management-7C7CFF?style=flat-square&labelColor=050510"/>
-  <img src="https://img.shields.io/badge/ERP_Architecture-00D9FF?style=flat-square&labelColor=050510"/>
-  <img src="https://img.shields.io/badge/Stakeholder_Leadership-8BFFB0?style=flat-square&labelColor=050510"/>
-  <img src="https://img.shields.io/badge/Product_Delivery-6C63FF?style=flat-square&labelColor=050510"/>
-</p>
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<table>
-<tr>
-<td width="15%" align="center">
-
-```txt
-2023
-→
-2024
-```
-
-</td>
-
-<td width="85%" valign="top">
-
-## JEUX Developers
-
-### Junior Project Manager
-
-Worked across mobile-first product ecosystems while balancing project leadership with engineering collaboration.
-
-### Responsibilities
-
-- Sprint planning & delivery coordination
-- Client communication & requirement engineering
-- Flutter & Kotlin development collaboration
-- QA alignment and workflow optimization
-- Delivery pipeline management
-
-<br/>
-
-<p align="left">
-  <img src="https://img.shields.io/badge/Flutter-00D9FF?style=flat-square&labelColor=050510"/>
-  <img src="https://img.shields.io/badge/Kotlin-7C7CFF?style=flat-square&labelColor=050510"/>
-  <img src="https://img.shields.io/badge/Agile_Delivery-8BFFB0?style=flat-square&labelColor=050510"/>
-  <img src="https://img.shields.io/badge/Product_Execution-6C63FF?style=flat-square&labelColor=050510"/>
-</p>
+- Git & GitHub
+- Agile / Scrum
+- Jira
+- Sprint Planning
+- Code Reviews
+- API Testing
+- Debugging
+- Prompt Engineering
 
 </td>
 </tr>
@@ -260,215 +217,237 @@ Worked across mobile-first product ecosystems while balancing project leadership
 
 ---
 
-# <img width="28" src="https://img.icons8.com/fluency/48/workstation.png"/> TECH STACK
+# <img width="28" src="https://img.icons8.com/fluency/48/artificial-intelligence.png"/> INDEPENDENT PRODUCTS & VENTURES
 
-<div align="center">
+These are products I independently designed and developed, from backend architecture to user-facing applications.
 
-### ENGINEERING
+## 01. TIJAVO
 
-<p>
-  <img src="https://skillicons.dev/icons?i=flutter,dart,kotlin,python,firebase,git,github,vscode,androidstudio,figma,postman"/>
-</p>
+**Retail Business Management Platform**
 
-</div>
+<img src="https://img.shields.io/badge/FOUNDER-7C7CFF?style=flat-square&labelColor=050510"/>
+<img src="https://img.shields.io/badge/FLUTTER-00D9FF?style=flat-square&labelColor=050510"/>
+<img src="https://img.shields.io/badge/FIREBASE-8BFFB0?style=flat-square&labelColor=050510"/>
 
-<br/>
+An integrated retail management solution designed to simplify everyday business operations and reduce dependence on manual registers and disconnected tools.
 
-<div align="center">
+**Core Features**
 
-| Architecture | Delivery | Systems |
-|---|---|---|
-| ERP Platforms | Agile PM | Mobile Apps |
-| AI Automation | API Integration | Product Systems |
-| Workflow Engineering | Team Leadership | UX Strategy |
+- Point of Sale (POS)
+- Inventory Management
+- Sales & Billing
+- Customer & Supplier Management
+- Credit Records
+- Staff Permissions
+- Operational Reporting
 
-</div>
-
----
-
-# <img width="28" src="https://img.icons8.com/fluency/48/artificial-intelligence.png"/> FEATURED PROJECTS
-
-<br/>
-
-## ENTERPRISE SYSTEMS
-
-<br/>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-# Fleet Management System
-
-### Enterprise Mobility Infrastructure
-
-```yaml
-Role: Technical PM + System Coordination
-Architecture: ERP + Real-time Operations
-Focus: Fleet Intelligence & Automation
-```
-
-Built a scalable operational ecosystem for fleet visibility, predictive maintenance, utilization analytics, and logistics coordination.
-
-### Stack
-`Flutter` `Firebase` `REST APIs`
-
-</td>
-
-<td width="50%" valign="top">
-
-# Invoice Management System
-
-### Financial Workflow Platform
-
-```yaml
-Role: Product Delivery + Workflow Design
-Architecture: Finance Automation
-Focus: Billing & Compliance
-```
-
-Designed automated invoice lifecycle workflows with reconciliation pipelines and audit-focused reporting systems.
-
-### Stack
-`Flutter` `Firebase` `Reporting Systems`
-
-</td>
-</tr>
-</table>
-
-<br/>
-
-<table>
-<tr>
-<td width="50%" valign="top">
-
-# Asset Management System
-
-### Enterprise Asset Intelligence
-
-```yaml
-Role: ERP Coordination
-Architecture: Lifecycle Tracking
-Focus: Monitoring & Visibility
-```
-
-Centralized organization-wide asset registration, operational monitoring, and lifecycle intelligence into a scalable ERP environment.
-
-### Stack
-`Flutter` `Firebase` `REST APIs`
-
-</td>
-
-<td width="50%" valign="top">
-
-# Cash Disbursement System
-
-### Compliance-Grade Transaction Engine
-
-```yaml
-Role: System Planning + Coordination
-Architecture: Financial Infrastructure
-Focus: Security & Traceability
-```
-
-Engineered secure disbursement workflows with audit-ready traceability and operational transparency for enterprise governance.
-
-### Stack
-`Flutter` `Secure APIs` `Workflow Automation`
-
-</td>
-</tr>
-</table>
-
-<br/>
+**Technology:** Flutter • Dart • Firebase
 
 ---
 
-<br/>
+## 02. BARBIQO
 
-## MOBILE PRODUCTS
+**Multi-Tenant Barber Queue Management SaaS**
 
-<br/>
+<img src="https://img.shields.io/badge/FOUNDER-7C7CFF?style=flat-square&labelColor=050510"/>
+<img src="https://img.shields.io/badge/FULL_STACK-00D9FF?style=flat-square&labelColor=050510"/>
+<img src="https://img.shields.io/badge/SAAS-8BFFB0?style=flat-square&labelColor=050510"/>
 
-<table>
-<tr>
-<td width="50%" valign="top">
+An independently developed queue management ecosystem connecting customers, barbers and shop owners through mobile and web applications.
 
-# Site Audit App
+**Core Features**
 
-### Field Operations Platform
+- Multi-tenant shop management
+- Customer queue joining
+- Token progression
+- Service management
+- Shop working hours
+- Role-based authentication
+- Barber and owner management
+- Operational validation
 
-Built a mobile-first inspection ecosystem with structured reporting, offline workflows, and operational audit pipelines.
+**Technology Stack**
 
-### Highlights
+`Java` `Spring Boot` `PostgreSQL` `Flutter` `React` `Tailwind CSS`
 
-- Offline-first architecture
-- Structured data collection
-- Field reporting optimization
+---
 
-### Stack
-`Flutter` `Firebase`
+# <img width="28" src="https://img.icons8.com/fluency/48/work.png"/> ENTERPRISE & CLIENT PROJECTS
 
-</td>
-
-<td width="50%" valign="top">
-
-# InstaSaver
-
-### Media Utility Application
-
-Developed a high-performance media management experience focused on speed, clean UI architecture, and optimized download pipelines.
-
-### Highlights
-
-- Lightweight architecture
-- Fast media processing
-- Optimized mobile UX
-
-### Stack
-`Flutter` `REST APIs`
-
-</td>
-</tr>
-</table>
-
-<br/>
+### Enterprise Applications — SOS Pakistan
 
 <table>
 <tr>
 <td width="50%" valign="top">
 
-# House Rent App
+## SOS Konnect
 
-### Rental Discovery Marketplace
+**Employee Self-Service Platform**
 
-End-to-end rental marketplace experience for property discovery, listing management, and tenant-landlord interaction.
+An enterprise HR mobile application independently developed for 1,000+ employees.
 
-### Stack
-`Flutter` `Firebase`
+- Leave applications
+- Salary advances and loans
+- Travel requests
+- Approval tracking
+- Payslips and HR forms
+- Circulars and notifications
+- Employee profiles
+
+`Flutter` `Dart` `Laravel APIs`
 
 </td>
-
 <td width="50%" valign="top">
 
-# QR Scanner
+## Enterprise Fleet Management
 
-### High-Speed Utility Tool
+**Fleet Operations Platform**
 
-Minimal and performance-focused QR scanning experience built for reliability and rapid decoding.
+Mobile application supporting fleet operations across 70 regions and 500+ vehicles.
 
-### Stack
-`Flutter` `Native APIs`
+- Emergency maintenance
+- Periodic maintenance
+- Fuel management
+- Request and status tracking
+- Role-based workflows
+- Operational reporting
+
+`Flutter` `Dart` `MERN APIs`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+## Enterprise Asset Management
+
+**Enterprise Asset Lifecycle Platform**
+
+Mobile application supporting the management of 18,000+ assets across multiple companies.
+
+- Asset registration and verification
+- Company-to-company transfers
+- Department transfers
+- Asset history
+- Deletion and recovery management
+- Audit management
+
+`Flutter` `Dart` `Laravel APIs`
+
+</td>
+<td width="50%" valign="top">
+
+## Pickup My Cash
+
+**Business Workflow Application**
+
+Developed mobile application features and integrated Laravel APIs for backend-driven business processes.
+
+- Mobile interface development
+- Data submission workflows
+- API response handling
+- Form validation
+- Debugging and improvements
+
+`Flutter` `Dart` `Laravel APIs`
 
 </td>
 </tr>
 </table>
+
+### International & Additional Client Applications
+
+<table>
+<tr>
+<td width="50%" valign="top">
+
+## ShareJoy
+
+**UK Event Management Application**
+
+- Mobile feature development
+- REST API integration
+- User experience improvements
+- Application delivery
+
+`Flutter`
+
+</td>
+<td width="50%" valign="top">
+
+## Tagmuh
+
+**Multi-Vendor Marketplace**
+
+- Mobile application development
+- Marketplace functionality
+- User-facing features
+
+`Flutter`
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+## Carchive
+
+**Vehicle Records & Maintenance**
+
+- Vehicle-related mobile features
+- Maintenance workflows
+
+`Flutter`
+
+</td>
+<td width="50%" valign="top">
+
+## MrFitX
+
+**Fitness & Wellness Application**
+
+- Fitness planning
+- Diet and hydration planning
+- Administrative workflows
+
+`Flutter`
+
+</td>
+</tr>
+</table>
+
+---
+
+# <img width="28" src="https://img.icons8.com/fluency/48/artificial-intelligence.png"/> CURRENT LEARNING & INTERESTS
+
+I'm continuously expanding my engineering capabilities, particularly in emerging technologies and intelligent software systems.
+
+- Python Development
+- AI & Machine Learning Fundamentals
+- Machine Learning Models
+- AI-Powered Chatbot Development
+- AI-Assisted Development Tools
+- Prompt Engineering
+- Automation & Intelligent Workflows
+
+---
+
+# <img width="28" src="https://img.icons8.com/fluency/48/graduation-cap.png"/> EDUCATION & CERTIFICATIONS
+
+**Bachelor of Science in Computer Science**
+
+COMSATS University Islamabad | 2020 – 2024
+
+**Professional Training**
+
+- Flutter & Dart Professional Training — NexSkill (Grade A)
+- Professional Scrum / PSPO I Preparation — Scrum.org
+- Project Management 101 — PMI
+- Jira for Project Management — Atlassian
 
 ---
 
 # <img width="28" src="https://img.icons8.com/fluency/48/combo-chart.png"/> GITHUB ANALYTICS
-
-<br/>
 
 <div align="center">
 
@@ -490,7 +469,7 @@ Minimal and performance-focused QR scanning experience built for reliability and
 
 ---
 
-# <img width="28" src="https://img.icons8.com/fluency/48/source-code.png"/> CONTRIBUTION MATRIX
+# <img width="28" src="https://img.icons8.com/fluency/48/code.png"/> CONTRIBUTION MATRIX
 
 <div align="center">
 
@@ -500,31 +479,31 @@ Minimal and performance-focused QR scanning experience built for reliability and
 
 ---
 
-# <img width="28" src="https://img.icons8.com/fluency/48/secured-letter.png"/> CONNECT
+# <img width="28" src="https://img.icons8.com/fluency/48/secured-letter.png"/> LET'S CONNECT
 
 <div align="center">
 
 <a href="mailto:fahadahmadsultanofficial@gmail.com">
-  <img src="https://img.shields.io/badge/Email-050510?style=for-the-badge&logo=gmail&logoColor=white&labelColor=050510&color=7C7CFF"/>
+<img src="https://img.shields.io/badge/Email-050510?style=for-the-badge&logo=gmail&logoColor=white&labelColor=050510&color=7C7CFF"/>
 </a>
 
 <a href="https://github.com/fahadmirfa">
-  <img src="https://img.shields.io/badge/GitHub-050510?style=for-the-badge&logo=github&logoColor=white&labelColor=050510&color=00D9FF"/>
+<img src="https://img.shields.io/badge/GitHub-050510?style=for-the-badge&logo=github&logoColor=white&labelColor=050510&color=00D9FF"/>
 </a>
 
 <a href="https://stackoverflow.com/users/22653921">
-  <img src="https://img.shields.io/badge/Stack_Overflow-050510?style=for-the-badge&logo=stackoverflow&logoColor=white&labelColor=050510&color=F48024"/>
+<img src="https://img.shields.io/badge/Stack_Overflow-050510?style=for-the-badge&logo=stackoverflow&logoColor=white&labelColor=050510&color=F48024"/>
 </a>
 
-</div>
+<br/><br/>
+
+**Lahore, Pakistan**
 
 <br/>
 
-<div align="center">
-
-```txt
-"Build systems that scale.
- Lead products that matter."
+```text
+"Think beyond the code.
+ Build beyond the expectations."
 ```
 
 </div>
