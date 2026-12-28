@@ -201,13 +201,19 @@ Mobile interfaces, data submission, form validation and API handling.
 <img width="100%" src="https://streak-stats.demolab.com?user=fahadmirfa&theme=transparent&hide_border=true&background=0D1117&stroke=30363D&ring=8B5CF6&fire=06B6D4&currStreakLabel=8B5CF6&sideLabels=8B949E&sideNums=E6EDF3&currStreakNum=FFFFFF&dates=8B949E" alt="GitHub contribution streak"/>
 
 </td>
+
 <td align="center" width="50%">
 
 **CONTRIBUTION STATS**
 
-<img width="100%" src="https://github-readme-stats.vercel.app/api?username=fahadmirfa&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=06B6D4&text_color=E6EDF3&include_all_commits=true" alt="GitHub contribution statistics"/>
+<img
+  width="100%"
+  src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=fahadmirfa&theme=github_dark&hide_logo=true"
+  alt="GitHub contribution statistics"
+/>
 
 </td>
+
 </tr>
 </table>
 
