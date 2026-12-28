@@ -1,3 +1,4 @@
+```markdown
 <div align="center">
 
 <img src="./hero.svg" width="100%" alt="Mirza Fahad | Mobile App Engineer | 3+ years experience"/>
@@ -191,12 +192,40 @@ Mobile interfaces, data submission, form validation and API handling.
 
 <div align="center">
 
-<img width="90%" src="https://streak-stats.demolab.com?user=fahadmirfa&hide_border=true&background=05060F&stroke=151B2D&ring=7C7CFF&fire=00D9FF&currStreakLabel=8BFFB0&sideLabels=E6EDF3&sideNums=E6EDF3&currStreakNum=FFFFFF&dates=7D8590" alt="GitHub streak"/>
+<table>
+<tr>
+<td align="center" width="50%">
 
-<img width="90%" src="https://raw.githubusercontent.com/fahadmirfa/fahadmirfa/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake"/>
+**GITHUB STREAK**
+
+<img width="100%" src="https://streak-stats.demolab.com?user=fahadmirfa&theme=transparent&hide_border=true&background=0D1117&stroke=30363D&ring=8B5CF6&fire=06B6D4&currStreakLabel=8B5CF6&sideLabels=8B949E&sideNums=E6EDF3&currStreakNum=FFFFFF&dates=8B949E" alt="GitHub contribution streak"/>
+
+</td>
+<td align="center" width="50%">
+
+**CONTRIBUTION STATS**
+
+<img width="100%" src="https://github-readme-stats.vercel.app/api?username=fahadmirfa&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=06B6D4&text_color=E6EDF3&include_all_commits=true" alt="GitHub contribution statistics"/>
+
+</td>
+</tr>
+</table>
+
+<br/>
+
+### Contribution Activity
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=fahadmirfa&bg_color=0D1117&color=8B949E&line=8B5CF6&point=06B6D4&area=true&hide_border=true" alt="GitHub contribution activity graph"/>
+
+<br/>
+
+### Contribution Snake
+
+<img width="100%" src="https://raw.githubusercontent.com/fahadmirfa/fahadmirfa/output/github-snake-dark.svg" alt="GitHub contribution snake animation"/>
 
 <br/><br/>
 
 **`> Think beyond the code. Build beyond the expectations._`**
 
 </div>
+```
