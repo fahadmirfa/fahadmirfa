@@ -230,10 +230,12 @@ Mobile interfaces, data submission, form validation and API handling.
 <div align="center">
 
 <img
-  src="https://raw.githubusercontent.com/fahadmirfa/fahadmirfa/output/github-snake-dark.svg"
-  alt="GitHub Contribution Snake"
+  src="https://raw.githubusercontent.com/fahadmirfa/fahadmirfa/output/github-contribution-grid-snake-dark.svg"
   width="100%"
+  alt="GitHub Contribution Snake"
 />
+
+</div>
 
 <br/>
 
