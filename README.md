@@ -1,4 +1,4 @@
-```markdown
+
 <div align="center">
 
 <img src="./hero.svg" width="100%" alt="Mirza Fahad | Mobile App Engineer | 3+ years experience"/>
@@ -228,4 +228,4 @@ Mobile interfaces, data submission, form validation and API handling.
 **`> Think beyond the code. Build beyond the expectations._`**
 
 </div>
-```
+
