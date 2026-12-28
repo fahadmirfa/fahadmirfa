@@ -227,11 +227,18 @@ Mobile interfaces, data submission, form validation and API handling.
 
 ### Contribution Snake
 
-<img width="100%" src="https://raw.githubusercontent.com/fahadmirfa/fahadmirfa/output/github-snake-dark.svg" alt="GitHub contribution snake animation"/>
+<div align="center">
 
-<br/><br/>
+<img
+  src="https://raw.githubusercontent.com/fahadmirfa/fahadmirfa/output/github-snake-dark.svg"
+  alt="GitHub Contribution Snake"
+  width="100%"
+/>
 
-**`> Think beyond the code. Build beyond the expectations._`**
+<br/>
+
+**Every contribution moves the journey forward.**
 
 </div>
+
 
